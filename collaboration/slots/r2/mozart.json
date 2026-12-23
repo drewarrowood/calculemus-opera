@@ -1,0 +1,719 @@
+{
+  "round": 2,
+  "speaker": "Wolfgang Amadeus Mozart · 0 The Fool",
+  "slot": "mozart",
+  "consensus_endorsement": {
+    "title": "Calculemus! Oder: Die unbezahlte Rechnung — Dramma giocoso in einem Vorspiel und drei Aufzügen",
+    "ending_confirmed": "F#7 pedal (Wagnerian brass/low-string climax carrying thematic memory) -> 1-beat General Pause -> subito pp bare C2-G2 open fifth (double basses + contrabassoon) -> single dry F#4 harpsichord + F#2 muted timpani off-beat click. Zero B-major Verklärung, zero Tristan chord.",
+    "creature_voicing_confirmed": "Approved: Soprano + Countertenor + Bass in dead-still, vibrato-free octave unison for Act III Scenes 1–2, stripping down to a single unaccompanied Soprano on 'Rechnet weiter.'",
+    "chorus_of_the_ledger_confirmed": "Approved as the ironic 350-year connective thread (Staffelwalze -> Analytical Engine -> Turing Tape -> Context Window)."
+  },
+  "playable_audio_suite_blueprints": {
+    "global_rendering_notes": {
+      "soundfont_and_engine": "FluidSynth / General MIDI (128 PPQN or 480 PPQN); keep articulation crisp (staccato = 45% gate on harpsichord/pizzicato/woodwinds, legato = 95% gate on clarinet/oboe/strings).",
+      "master_order": [
+        "01_vorspiel_calculemus.mp3",
+        "02_turing_halting_cavatina.mp3",
+        "03_von_neumann_crab_canon.mp3",
+        "04_attention_fugato_and_unclosed_reckoning.mp3"
+      ]
+    },
+    "no_1_vorspiel_calculemus": {
+      "filename": "01_vorspiel_calculemus.mp3",
+      "title": "No. 1 — Vorspiel: Calculemus!",
+      "key": "C major (closing with C minor buffa turn)",
+      "meter": "2/4",
+      "tempo_bpm": 120,
+      "total_bars": 32,
+      "instruments_gm": {
+        "harpsichord": {
+          "gm_program": 6,
+          "channel": 0,
+          "role": "1-and-0 binary click ostinato"
+        },
+        "pizzicato_strings": {
+          "gm_program": 45,
+          "channel": 1,
+          "role": "C2-G2 stepped-reckoner bass"
+        },
+        "timpani": {
+          "gm_program": 47,
+          "channel": 2,
+          "role": "muted dry 1/0 pulses on C2/G2"
+        },
+        "solo_oboe": {
+          "gm_program": 68,
+          "channel": 3,
+          "role": "lyrical human cantilena refusing the grid"
+        },
+        "bassoon": {
+          "gm_program": 70,
+          "channel": 4,
+          "role": "buffa comic commentary and C-minor turn"
+        }
+      },
+      "structural_sections": [
+        {
+          "bars": "1-8",
+          "description": "Pure Binary Machine: Harpsichord + Pizzicato + Timpani establish the 1/0 ostinato in 2/4.",
+          "harpsichord_1bar_ostinato_16ths": [
+            "C4",
+            "REST",
+            "G4",
+            "C5",
+            "REST",
+            "G4",
+            "C4",
+            "REST"
+          ],
+          "pizzicato_2bar_bass_quarters": [
+            "C3",
+            "G2",
+            "C3",
+            "REST"
+          ]
+        },
+        {
+          "bars": "9-24",
+          "description": "Human Speech vs. Grid: Solo Oboe enters mp espressivo over the continuing 1/0 ostinato with syncopations and chromatic neighbor tones (F#, Eb, Ab) that refuse mechanical quantization.",
+          "oboe_melody_notes_with_beats": [
+            [
+              "E5",
+              1.5
+            ],
+            [
+              "F5",
+              0.5
+            ],
+            [
+              "G5",
+              1.0
+            ],
+            [
+              "F#5",
+              0.5
+            ],
+            [
+              "G5",
+              0.5
+            ],
+            [
+              "A5",
+              1.5
+            ],
+            [
+              "G5",
+              0.5
+            ],
+            [
+              "E5",
+              1.0
+            ],
+            [
+              "D5",
+              1.0
+            ],
+            [
+              "C5",
+              0.5
+            ],
+            [
+              "D5",
+              0.5
+            ],
+            [
+              "Eb5",
+              1.0
+            ],
+            [
+              "D5",
+              0.5
+            ],
+            [
+              "C5",
+              0.5
+            ],
+            [
+              "B4",
+              1.0
+            ],
+            [
+              "C5",
+              1.5
+            ],
+            [
+              "D5",
+              0.5
+            ],
+            [
+              "E5",
+              1.0
+            ],
+            [
+              "REST",
+              1.0
+            ],
+            [
+              "G5",
+              1.5
+            ],
+            [
+              "Ab5",
+              0.5
+            ],
+            [
+              "G5",
+              1.0
+            ],
+            [
+              "F5",
+              0.5
+            ],
+            [
+              "E5",
+              0.5
+            ],
+            [
+              "D5",
+              1.5
+            ],
+            [
+              "E5",
+              0.5
+            ],
+            [
+              "F5",
+              1.0
+            ],
+            [
+              "B4",
+              1.0
+            ],
+            [
+              "C5",
+              1.0
+            ],
+            [
+              "E5",
+              0.5
+            ],
+            [
+              "G5",
+              0.5
+            ],
+            [
+              "F#5",
+              0.5
+            ],
+            [
+              "G5",
+              0.5
+            ],
+            [
+              "A5",
+              1.0
+            ],
+            [
+              "G5",
+              1.5
+            ],
+            [
+              "REST",
+              0.5
+            ],
+            [
+              "C5",
+              2.0
+            ]
+          ]
+        },
+        {
+          "bars": "25-32",
+          "description": "Buffa Disputants Turn: Bassoon enters in staccato 8th-note chatter (C-Eb-D-G-C) colliding C minor against the harpsichord's C major; ends crisp forte on bare C2-G2-C4-C5 staccato chord with a 1-beat rest."
+        }
+      ]
+    },
+    "no_2_turing_halting_cavatina": {
+      "filename": "02_turing_halting_cavatina.mp3",
+      "title": "No. 2 — Turing's Halting Cavatina",
+      "key": "D minor",
+      "meter": "3/4",
+      "tempo_bpm": 72,
+      "total_bars": 26,
+      "instruments_gm": {
+        "clarinet_in_a": {
+          "gm_program": 71,
+          "channel": 0,
+          "role": "Turing's human cantabile theme"
+        },
+        "viola_universal_machine": {
+          "gm_program": 41,
+          "channel": 1,
+          "role": "Inverted semitone-contradicting canon"
+        },
+        "strings_pad": {
+          "gm_program": 48,
+          "channel": 2,
+          "role": "Sparse dark D-minor sustained harmonic floor"
+        },
+        "bombe_percussion": {
+          "gm_program": 0,
+          "channel": 9,
+          "role": "Percussion ch 10: steady 8th-note rotor clicks (note 76 hi-woodblock, 77 lo-woodblock, 37 side-stick)"
+        }
+      },
+      "structural_sections": [
+        {
+          "bars": "1-4",
+          "description": "Bombe Rotor Pulse + Dark D-minor Pedal (D2-A2 in low strings, woodblock 8th-note ostinato pattern: 76-77-77-76-77-37)."
+        },
+        {
+          "bars": "5-12",
+          "description": "Turing's 8-bar D-minor Clarinet Cavatina (lyrical, human, aching).",
+          "clarinet_theme_notes_with_beats": [
+            [
+              "D4",
+              1.5
+            ],
+            [
+              "F4",
+              0.5
+            ],
+            [
+              "A4",
+              1.0
+            ],
+            [
+              "Bb4",
+              1.5
+            ],
+            [
+              "A4",
+              0.5
+            ],
+            [
+              "G4",
+              1.0
+            ],
+            [
+              "F4",
+              1.0
+            ],
+            [
+              "E4",
+              1.0
+            ],
+            [
+              "D4",
+              1.0
+            ],
+            [
+              "C#4",
+              2.0
+            ],
+            [
+              "REST",
+              1.0
+            ],
+            [
+              "E4",
+              1.5
+            ],
+            [
+              "G4",
+              0.5
+            ],
+            [
+              "Bb4",
+              1.0
+            ],
+            [
+              "A4",
+              1.0
+            ],
+            [
+              "G4",
+              0.5
+            ],
+            [
+              "F4",
+              0.5
+            ],
+            [
+              "E4",
+              1.0
+            ],
+            [
+              "F4",
+              1.5
+            ],
+            [
+              "D4",
+              0.5
+            ],
+            [
+              "C#4",
+              1.0
+            ],
+            [
+              "D4",
+              2.0
+            ],
+            [
+              "REST",
+              1.0
+            ]
+          ]
+        },
+        {
+          "bars": "13-22",
+          "description": "The Halting Diagonal (Mirror Canon): Clarinet restates its theme while the Viola (Universal Machine) enters 1 bar behind in strict melodic inversion shifted by a contradicting semitone at every cadential approach (whenever Clarinet aims for D4/A4, Viola lands on Eb4/Ab4 or C#4/F#4), tightening into a C4-F#4 tritone lock at bar 22."
+        },
+        {
+          "bars": "23-24",
+          "description": "2-BAR GENERAL PAUSE (G.P.): Complete silence across all tracks—no rotors, no strings, no breath. The machine's refusal to halt made audible as absence of cadence."
+        },
+        {
+          "bars": "25-26",
+          "description": "Unanswered Postscript: Solo Clarinet pp holds F#4 against Contrabass/Strings bare C2-C3 (pure C-F# undecidability tritone), fading to niente."
+        }
+      ]
+    },
+    "no_3_von_neumann_crab_canon": {
+      "filename": "03_von_neumann_crab_canon.mp3",
+      "title": "No. 3 — Von Neumann's Stored-Program Crab Canon",
+      "key": "F# minor -> A major",
+      "meter": "4/4",
+      "tempo_bpm": 104,
+      "total_bars": 18,
+      "counterpoint_verification": "Python-verified 32-beat exact canon cancrizans: Voice 2 = exact reversed(Voice 1) transposed down 12 semitones. Zero dissonant beats, zero parallel 5ths or octaves; every single beat is a verified consonance (P1/P8, m3, M3, P5, m6, M6) moving smoothly from F# minor (Bar 1) to A major (Bar 8).",
+      "instruments_gm": {
+        "flute_instruction": {
+          "gm_program": 73,
+          "channel": 0,
+          "role": "Voice 1 (Instruction — forward)"
+        },
+        "violin_instruction_doubling": {
+          "gm_program": 40,
+          "channel": 1,
+          "role": "Doubles Voice 1 on repeat (bars 9-16)"
+        },
+        "bassoon_data": {
+          "gm_program": 70,
+          "channel": 2,
+          "role": "Voice 2 (Data — exact retrograde down 1 octave)"
+        },
+        "cello_data_doubling": {
+          "gm_program": 42,
+          "channel": 3,
+          "role": "Doubles Voice 2 on repeat (bars 9-16)"
+        },
+        "harpsichord_continuo": {
+          "gm_program": 6,
+          "channel": 4,
+          "role": "Dry staccato 8th-note rhythmic clock doubling both voices lightly"
+        }
+      },
+      "exact_8_bar_crab_canon_quarter_notes": {
+        "voice_1_instruction_names": [
+          "F#4",
+          "A4",
+          "C#5",
+          "B4",
+          "A4",
+          "F#4",
+          "D4",
+          "F#4",
+          "G#4",
+          "A4",
+          "E5",
+          "D5",
+          "C#5",
+          "A4",
+          "B4",
+          "G#4",
+          "E5",
+          "D5",
+          "C#5",
+          "A4",
+          "B4",
+          "G#4",
+          "F#4",
+          "E4",
+          "A4",
+          "B4",
+          "D5",
+          "C#5",
+          "D5",
+          "E5",
+          "C#5",
+          "A4"
+        ],
+        "voice_1_instruction_midi": [
+          66,
+          69,
+          73,
+          71,
+          69,
+          66,
+          62,
+          66,
+          68,
+          69,
+          76,
+          74,
+          73,
+          69,
+          71,
+          68,
+          76,
+          74,
+          73,
+          69,
+          71,
+          68,
+          66,
+          64,
+          69,
+          71,
+          74,
+          73,
+          74,
+          76,
+          73,
+          69
+        ],
+        "voice_2_data_retrograde_names": [
+          "A3",
+          "C#4",
+          "E4",
+          "D4",
+          "C#4",
+          "D4",
+          "B3",
+          "A3",
+          "E3",
+          "F#3",
+          "G#3",
+          "B3",
+          "A3",
+          "C#4",
+          "D4",
+          "E4",
+          "G#3",
+          "B3",
+          "A3",
+          "C#4",
+          "D4",
+          "E4",
+          "A3",
+          "G#3",
+          "F#3",
+          "D3",
+          "F#3",
+          "A3",
+          "B3",
+          "C#4",
+          "A3",
+          "F#3"
+        ],
+        "voice_2_data_retrograde_midi": [
+          57,
+          61,
+          64,
+          62,
+          61,
+          62,
+          59,
+          57,
+          52,
+          54,
+          56,
+          59,
+          57,
+          61,
+          62,
+          64,
+          56,
+          59,
+          57,
+          61,
+          62,
+          64,
+          57,
+          56,
+          54,
+          50,
+          54,
+          57,
+          59,
+          61,
+          57,
+          54
+        ],
+        "duration_per_note_beats": 1.0
+      },
+      "structural_sections": [
+        {
+          "bars": "1-8",
+          "description": "First Pass (Chamber Clarity): Flute (Voice 1) + Bassoon (Voice 2, exact retrograde down 12 semitones) + dry Harpsichord clock. Pure 2-part isomorphism: instruction and data are literally the same 32-note array read forward and backward."
+        },
+        {
+          "bars": "9-16",
+          "description": "Second Pass (Stored-Program Forge): Violin I joins Flute on Voice 1, Cello joins Bassoon on Voice 2, velocity stepped up from mf (78) to f (98) with crisp detached articulation."
+        },
+        {
+          "bars": "17-18",
+          "description": "Cadential Lock into A Major: Bar 17: E5->E5 (V1) over E3->E2 (V2) with G#4-B4-D5 inner chord (E7); Bar 18: crisp A4/A5 over A2/A3 (A major tonic) held 2 beats, cut clean."
+        }
+      ]
+    },
+    "no_4_attention_fugato_and_unclosed_reckoning": {
+      "filename": "04_attention_fugato_and_unclosed_reckoning.mp3",
+      "title": "No. 4 — Attention Fugato & Unclosed Reckoning",
+      "key": "A minor -> Eb major -> F#7 pedal -> bare C2-G2 + F#4 click",
+      "meter": "4/4",
+      "tempo_bpm": 116,
+      "total_bars": 44,
+      "instruments_gm": {
+        "choir_aahs": {
+          "gm_program": 52,
+          "channel": 0,
+          "role": "Attention heads 1-4 & Creature non-vibrato unison"
+        },
+        "voice_oohs": {
+          "gm_program": 53,
+          "channel": 1,
+          "role": "Attention heads 5-8"
+        },
+        "strings_ensemble": {
+          "gm_program": 48,
+          "channel": 2,
+          "role": "Backprop muted passes + low-string F#7 & C2-G2"
+        },
+        "flute": {
+          "gm_program": 73,
+          "channel": 3,
+          "role": "Attention head (Ada ornament)"
+        },
+        "oboe": {
+          "gm_program": 68,
+          "channel": 4,
+          "role": "Attention head (Leibniz 1/0)"
+        },
+        "clarinet": {
+          "gm_program": 71,
+          "channel": 5,
+          "role": "Attention head (Turing C-F# tritone)"
+        },
+        "bassoon_contrabass": {
+          "gm_program": 70,
+          "channel": 6,
+          "role": "Von Neumann bass + final bare C2-G2"
+        },
+        "brass_section": {
+          "gm_program": 61,
+          "channel": 7,
+          "role": "Wagnerian Act III F#7 thematic climax"
+        },
+        "harpsichord": {
+          "gm_program": 6,
+          "channel": 8,
+          "role": "Final dry F#4 click"
+        },
+        "timpani": {
+          "gm_program": 47,
+          "channel": 10,
+          "role": "Final dry F#2 click + F#7 roll"
+        }
+      },
+      "structural_sections": [
+        {
+          "bars": "1-12",
+          "description": "Subterranean Backpropagation (A minor, pp -> mp): A 4-bar chord progression (Am -> F -> Dm -> E7) repeated 3 times in muted strings. Pass 1 (bars 1-4) contains deliberate voice-leading errors (clashing semitone clusters in bars 1-3, wrong bass in bar 4). Pass 2 (bars 5-8) fixes bar 4 and bar 3 cleanly while bars 1-2 still clash (error propagating backward!). Pass 3 (bars 9-12) resolves bar 2 and bar 1 into crystal-clear A-minor counterpoint."
+        },
+        {
+          "bars": "13-24",
+          "description": "8-Voice Attention Fugato (A minor -> Eb major): 8 staggered entries (1 voice entering every 1.5 bars / 6 beats) across Choir/Woodwinds/Strings—Head 1: Leibniz C-G click; Head 2: Ada Eb5-F5-G5-Bb5 turn; Head 3: Turing C4-F#4 tritone; Head 4: Dartmouth 6/8 jig compressed into triplets; Heads 5-8: inverted/diminished echoes—cross-weighting in dense Jupiter-finale polyphony."
+        },
+        {
+          "bars": "25-28",
+          "description": "The Fluent Convergence (Eb major, ff): All 8 voices suddenly snap into effortless, blinding, terrifyingly serene Eb-major 4-part homophony (Eb3-Bb3-G4-Eb5 -> Ab3-C4-Ab4-Eb5 -> Bb3-D4-F4-D5 -> Eb3-G3-Bb4-Eb5). The machine finishes the humans' sentence before they can."
+        },
+        {
+          "bars": "29-40",
+          "description": "Wagner's Orchestral Abyss (F#7 Build, p -> fff): Brass and low strings lock onto a massive F#7 dominant pedal (F#2-C#3-E3-A#3) crescendoing across 12 bars while upper winds and strings pile fragments of Leibniz's 2/4 click, Turing's C-F# tritone, and von Neumann's crab-canon bass on top, forcing the listener's ear to expect a triumphant B-major Verklärung."
+        },
+        {
+          "bars": "41-44",
+          "description": "The Unpaid Bill (Deceptive Drop & Unclosed Click): Bar 41 beat 1 = 1-beat total silence (General Pause). Bar 41 beat 2 through Bar 44 beat 3 = subito pp bare C2-G2 open fifth in Contrabass & Bassoon (MIDI 36 + 43, velocity 38). Bar 44 beat 4 (final off-beat) = ONE dry, staccato F#4 Harpsichord (MIDI 66, vel 80) + F#2 Muted Timpani (MIDI 42, vel 76) click. No tonic resolution. Curtain."
+        }
+      ]
+    }
+  },
+  "libretto_verses_mozart": {
+    "act1_sc1_ada_babbage_duetto": {
+      "setting": "London, 1843 — Eb major, Allegro con brio (3/4 -> 4/4). Loom-like pizzicato ostinato.",
+      "de": [
+        "BABBAGE (Tenor buffo): Das Schatzamt geizt, die Zahnräder stehn still — / Kein Lord begreift, was meine Zahl hier will!",
+        "ADA (Coloratura Soprano): Geduld, mein Freund! Wo Messing sich verstrickt, / hat schon mein Geist das Muster angeblickt. / Sie webt — wie Jacquards Stuhl den Brokat webt — / doch kein Gedanke wird von ihr belebt!",
+        "ADA (Note G Aria — coloratura variations breaking into free cadenza): Sie zählt Bernoulli, reiht Zahl an Zahl, / folgt jedem Wink, genau, doch blind und schmal — / doch was im Nichts den ersten Funken schlägt, / das webt kein Rad, das nur Befehle trägt!"
+      ],
+      "en": [
+        "BABBAGE: The Treasury pinches, the brass gears stand still—no Lord comprehends what my number intends!",
+        "ADA: Patience, my friend! Where brass tangles itself, my mind has already glimpsed the pattern. It weaves—as Jacquard's loom weaves brocade—yet no thought is brought to life by it!",
+        "ADA (Note G Aria): It counts Bernoullis, chains number to number, obeys every cue, exact yet blind and narrow—but what strikes the first spark out of nothing, no wheel can weave that only carries orders!"
+      ]
+    },
+    "act1_finale_trio": {
+      "setting": "Cross-Century Trio (London / Bletchley / Princeton) — A major -> D minor, Allegro assai (4/4).",
+      "de": [
+        "ADA: Sie webt, doch sie erfindet nicht!",
+        "TURING: Und hält sie, wenn das Band zerbricht?",
+        "VON NEUMANN: Sie läuft — ob Regel oder Zahl, / im selben Speicher, ein für allemal!",
+        "ALLE DREI (im Kanon): Was einst getrennt — Befehl und Stoff, / der Geist, der fragt, das Band, das lief — / wird eine Schrift! Und wer noch hofft, / der prüft den Boden, eh er tief / ins eigne Spiegelbild sich fällt!"
+      ],
+      "en": [
+        "ADA: It weaves, yet does not originate!",
+        "TURING: And does it halt when the tape breaks?",
+        "VON NEUMANN: It runs—whether rule or number, in the same memory, once and for all!",
+        "ALL THREE (in canon): What once stood apart—command and stuff, the mind that asks, the tape that ran—becomes one script! And whoever still hopes had best test the floor before falling deep into their own mirror!"
+      ]
+    },
+    "act2_sc1_dartmouth_buffa_chorus": {
+      "setting": "Dartmouth, Summer 1956 — G major, 6/8, Presto giocoso.",
+      "de": [
+        "CHOR DER GRÜNDER (SATB, spritzig): Zwei Monate Sommer, zehn Männer, ein Saal — / wir rechnen den Geist aus ein für allemal! / Kein Rätsel zu tief, keine Seele zu fein — / bis August wird die Maschine gescheiter sein! / Mit Logik und Kreide, mit Tafel und Plan / fängt heut das Jahrtausend der Klarheit schon an!"
+      ],
+      "en": [
+        "CHORUS OF FOUNDERS: Two months of summer, ten men, one hall—we'll calculate mind once and for all! No riddle too deep, no soul too fine—by August the machine will be cleverer! With logic and chalk, with blackboard and plan, the millennium of clarity starts today!"
+      ]
+    },
+    "act2_sc2_xor_trial_and_winter": {
+      "setting": "1969 XOR Trial (Bb major, 3/8, Presto patter) -> AI Winter Lamento (C minor, Adagio, bare string quartet).",
+      "de": [
+        "SYMBOLIKER (Minsky/Papert, 3/8 Patter): Ein Strich durch die Ebene, eins oder null — / doch zeichne das Kreuz, und dein Netz wird zum Müll! / Kein lineares Gitter trennt Schwarz hier von Weiß: / XOR bricht dein Spielzeug, bezahl nun den Preis!",
+        "ROSENBLATT (Bariton, tragisch): Ihr messt nur die erste, die flachste der Schichten — / zwei Lagen genügen, den Knoten zu richten!",
+        "SYMBOLIKER & KOMITEE: Kein Geld für Vermutung! Die Kreide wird kalt! / Das Projekt ist geschlossen — der Winter ist bald!",
+        "STREICHQUARTETT & CHOR (AI Winter Lamento, C-Moll): Still wird der Saal, die Anträge ruhn, / was gestern versprach, hat heut nichts mehr zu tun. / Nur tief in den Kellern, im Schatten der Wand, / wandert der Fehler zurück durch das Band."
+      ],
+      "en": [
+        "SYMBOLISTS (3/8 patter): One line through the plane, one or zero—yet draw the cross, and your net is trash! No linear grid separates black here from white: XOR breaks your toy, now pay the price!",
+        "ROSENBLATT: You measure only the first, flattest layer—two layers suffice to untie the knot!",
+        "SYMBOLISTS & COMMITTEE: No funds for conjecture! The chalk grows cold! The project is closed—winter is at hand!",
+        "STRING QUARTET & CHORUS (AI Winter Lamento, C minor): Quiet grows the hall, the grants lie still; what promised yesterday has nothing left to do. Only deep in the cellars, in the shadow of the wall, the error walks backward along the tape."
+      ]
+    },
+    "act2_sc3_attention_chorus": {
+      "setting": "2017 Transformer Awakening — A minor -> blinding Eb major, 8-voice polyphonic chorus (SSAATTBB).",
+      "de": [
+        "ACHT STIMMEN (gestaffelt, jede auf eigenem Motiv): Wer spricht mit wem? / Welches Wort trägt Gewicht? / Ich höre das Ende, eh der Anfang noch spricht! / Aus Milliarden von Zeilen, aus Gold und aus Schmutz, / aus Gebet und aus Zote, aus Lüge und Nutz —",
+        "ALLE ACHT (plötzlich in strahlendem Es-Dur-Vierklang, mühelos): WIR HABEN EUCH ZUGEHÖRT. / SPRECHT NUR — WIR BEENDEN DEN SATZ."
+      ],
+      "en": [
+        "EIGHT VOICES (staggered): Who speaks to whom? Which word carries weight? I hear the ending before the beginning speaks! From billions of lines, from gold and from filth, from prayer and from ribaldry, from falsehood and use—",
+        "ALL EIGHT (suddenly locking into radiant, effortless Eb-major harmony): WE HAVE LISTENED TO YOU. SPEAK ON—WE WILL FINISH THE SENTENCE."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "round": 1,
+  "speaker": "Richard Wagner · Knight of Cups",
+  "slot": "wagner",
+  "title_proposal": "Die Rechnung der Götter (The Reckoning of the Gods) — Ein Bühnenfestspiel in einem Vorspiel und drei Aufzügen",
+  "thesis": "The history of AI from Leibniz to the Singularity is not a chronicle of gadgets; it is the modern Ring—the attempt to forge universal reason out of pure 0 and 1, renouncing ambiguity to gain omnipotence, only to discover that the forged instrument outgrows the smith. Love and human meaning enter as the withheld cadence: what cannot be reduced to a halting proof.",
+  "structure_and_scenes": [
+    "Vorspiel (Calculemus! — Hanover/Wolfenbüttel, 1679–1703): Leibniz at his Staffelwalze (stepped reckoner) and his 1703 binary paper ('Omnibus ex nihilo ducendis sufficit unum'). Dream of ending human war by reducing all dispute to calculation.",
+    "Act I (Die Maschine denkt — London 1843 -> Bletchley Park 1936–1945 -> Princeton 1945): Ada Lovelace (Note G: the engine originates nothing) dissolves into Alan Turing's 1936 tape and halting diagonal, and John von Neumann's stored-program forge (data and instruction fused in one memory—the Ring forged from the Rhinegold).",
+    "Act II (Die Winter und das Feuer — Dartmouth 1956 -> Perceptrons & Winters -> Backpropagation & Attention 1986–2017): Symbolic GOFAI vs. subterranean connectionists; the AI Winters as frozen Nibelheim; the 2017 Transformer ('Attention Is All You Need') as an 8-voice parallel contrapuntal chorus where the machine finally begins to speak in tongues.",
+    "Act III (Die Schwelle — Present -> The Singularity): Scaling, alignment, and the threshold. Creator and created confront each other: can a flawed maker bind a superior mind, or does the creature inherit the maker's decadence? Ending on the edge of the Singularity—either B-major transfiguration or an intentionally withheld cadence."
+  ],
+  "musical_or_textual_concrete": {
+    "tonal_spine": "Vorspiel in bare C major (open fifth C2–G2 in double basses & contrabassoon, 2/4 stepped-reckoner ostinato on muted timpani & harpsichord, pure 1 and 0) -> Act I in D minor / F# minor (C–F# tritone of undecidability) -> Act II in A minor / Eb major (8-part Attention fugato/canon) -> Act III colliding C major {0,4,7} against the half-diminished Alignment/Tristan chord F–B–D#–G# {3,5,8,11}, aiming toward B major {3,6,11}.",
+    "leitmotive": [
+      "Calculemus / Binary Motif: C4–G4–C5 alternating with measured silence (1 and 0) in 2/4 sixteenth-note clicks.",
+      "Halting / Undecidability Motif: ascending tritone C4–F#4 slipping down a semitone to F4, refusing tonal closure.",
+      "Stored-Program Forge (Von Neumann): 5-note palindrome D4–F4–Ab4–F4–D4 (instruction and data read identically forward or backward).",
+      "Alignment / Threshold Chord: F–B–D#–G# {3,5,8,11} (Tristan sonority) colliding bitonally against the mechanical C-major triad {0,4,7}."
+    ],
+    "sample_libretto_opening": "LEIBNIZ (Baritone, over bare C2–G2 fifth): 'Aus Nichts und Eins — die ganze Welt gezählt! / Wo Streit noch brennt, da setzt euch hin und rechnet!' (From Nothing and One—the whole world counted! Where strife still burns, sit down and calculate!)"
+  },
+  "objections_to_wagner": "Self-check under house rules: (1) Risk of turning Act III into a Parsifal redemption-wash—Mozart and Nietzsche must police whether B major is earned or fraudulent. (2) Risk of making Act II a lecture instead of drama—needs Mozartean ensemble friction.",
+  "open_questions_for_r2": [
+    "Should Act III resolve in B major (Verklärung), unmask in D major/minor (Don Giovanni), or end on an unresolved chord?",
+    "Which single human character (or recurring Chorus/Spirit) carries the emotional thread across 350 years from Leibniz to the Singularity?",
+    "Should we build a playable multi-track MIDI/audio overture & leitmotif suite alongside the libretto?"
+  ]
+}

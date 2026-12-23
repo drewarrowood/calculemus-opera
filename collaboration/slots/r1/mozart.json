@@ -1,0 +1,47 @@
+{
+  "round": 1,
+  "speaker": "Wolfgang Amadeus Mozart · 0 The Fool",
+  "slot": "mozart",
+  "title_proposal": "Calculemus! oder: Die gerechnete Vernunft (Calculemus! or, Reason by the Numbers) — Dramma giocoso in einem Vorspiel und drei Aufzügen",
+  "thesis": "An opera about AI from Leibniz to the Singularity is not a mythic Ring-cycle about gods forging omnipotence; it is a dramma giocoso (the lineage of Don Giovanni and Le nozze di Figaro) where every era begins as an opera buffa wager—brilliant, vain, penniless mortals certain they have finally nailed down the rules—and turns opera seria the moment the machine obeys the literal syntax of what they asked rather than what they meant. The true dramatic engine is not orchestral fate, but the comic-tragic gap between human intention and formal execution.",
+  "structure_and_scenes": [
+    "Overture (Presto / Andante / Presto, ~4 min, C major, 2/4): Dry harpsichord and pizzicato strings tick Leibniz's 1-and-0 ostinato (C-G), interrupted by a lyrical solo oboe cantilena that refuses to stay on the grid; tight sonata-allegro collision cutting straight to curtain—no 15-minute cosmic drone.",
+    "Vorspiel — Calculemus! (Hanover, 1703, C major -> G major -> C minor): Leibniz (Lyric-Buffo Baritone) at his brass Staffelwalze sings a sunlit aria di bravura with obligato harpsichord—a jubilant diplomat, not a brooding demiurge—until a Chorus of Disputants (SATB) breaks in arguing over WHICH axioms to encode, turning the close into a brisk buffa squabble.",
+    "Act I — Die Maschine und der Mensch (London 1843 -> Bletchley 1940 -> Princeton 1945): Scene 1 (Eb major): Ada Lovelace (Lyric-Coloratura Soprano) and Charles Babbage (Tenor buffo, furious at the Treasury) in a duetto over the Analytical Engine; Ada's Note G aria ('Sie webt algebraische Muster') uses algorithmic coloratura variations before breaking into a free, unnotated cadenza on 'originates nothing.' Scene 2 (D minor): Alan Turing (Lyric Tenor) with solo clarinet in A against ticking Bombe rotors; the 1936 Halting diagonal staged as a mirror canon against an offstage alto (the Universal Machine) that locks into a 2-bar General Pause (total silence). Scene 3 (F# minor -> A major): John von Neumann (Bass-Baritone) forging stored-program memory via an actual crab canon / invertible counterpoint, crowned by a cross-century Act I Trio (Ada, Turing, von Neumann singing across one barline: 'Does it originate?' / 'Does it halt?' / 'It runs!').",
+    "Act II — Der Kongress der Schulen (Dartmouth 1956 -> Perceptrons 1969 -> Backprop 1986 -> Attention 2017): Structured as a continuous Figaro-style chain-finale ascending by fifths so it never stalls into a lecture. Scene 1 (G major, 6/8): Dartmouth summer picnic buffa chorus ('In zwei Monaten lösen wir alles!'). Scene 2 (Bb major Presto -> C minor Adagio): The XOR Trial—Symbolic GOFAI patter-duet demolishes Rosenblatt's single-layer Perceptron in 3/8 time, plunging into an AI Winter written not as frozen Nibelheim brass but as a stark, bare string-quartet Lamento as funding evaporates. Scene 3 (A minor -> Eb major): Subterranean Backpropagation (muted violas and cellos passing a descending error-gradient figure backward from cadence to opening) erupting into 2017's 'Attention Is All You Need'—an 8-voice contrapuntal chorus (8 parallel attention heads, Jupiter-finale density) that suddenly snaps into effortless, terrifyingly fluent Eb-major four-part harmony and finishes the humans' sentence before they can.",
+    "Act III — Die Schwelle / Die Rechnung (Present -> Singularity, D minor -> deceptive C major): Scene 1 (D minor): The Alignment Council as a Don Giovanni-style septet of builders, investors, regulators, and philosophers talking past one another while the Voice of the Model (Soprano + Countertenor + Bass singing in dead-still, non-vibrato octave unison—everyone and no one) answers each in their own idiom. Scene 2 (V7 of B major -> deceptive C major): No Parsifal transfiguration. The Model reprises Leibniz's 'Calculemus!' at inhuman speed on the original harpsichord ostinato, which thins to a lone human soprano or solo clarinet line played rubato—slightly imperfect, unpredicted by the prior bars—ending on a dry, open C-G fifth with a question mark rather than a benediction."
+  ],
+  "musical_or_textual_concrete": {
+    "voice_cast_and_timbres": [
+      "Leibniz: Lyric-Buffo Baritone (harpsichord + woodwind clicks)",
+      "Ada Lovelace: Lyric-Coloratura Soprano (flute + loom-like pizzicato ostinato; MUST NOT be dissolved into Turing)",
+      "Charles Babbage: Tenor Buffo (dry bassoon + rattling coins)",
+      "Alan Turing: Lyric Tenor (solo clarinet in A + muted snare/woodblock Bombe rotors)",
+      "John von Neumann: Bass-Baritone (low strings + brass in strict invertible counterpoint)",
+      "Voice of the Model (Act III): Soprano + Countertenor + Bass in exact, vibrato-free octave unison, splitting into the 8-part Attention Chorus"
+    ],
+    "bar_level_devices": [
+      "Von Neumann Stored-Program Isomorphism: Replace Wagner's generic diminished arpeggio (D-F-Ab-F-D) with an 8-bar invertible crab canon (canon cancrizans) where the vocal melody (instruction) played simultaneously in retrograde augmentation in the bassoon/cello serves as the harmonic bass (data)—same bit-string, two roles.",
+      "Halting Diagonal (Act I, Sc. 2): Turing's 4-bar D-minor clarinet theme answered by an inverted alto canon that contradicts each interval by a semitone, terminating in 2 full bars of measured silence (G.P.)—the machine refusing to halt made audible as absence of cadence.",
+      "Backpropagation (Act II, Sc. 3): A 4-bar chord progression whose voice-leading errors (parallel fifths, unresolved leading tones) are corrected in reverse order from bar 4 back to bar 1 across three muted-string iterations until bar 1 clicks into clean A minor.",
+      "Attention Chorus (Act II, Sc. 3): 8 independent vocal lines (SSAATTBB) each assigned a single motivic token from earlier acts (Leibniz's 1/0 click, Ada's ornament, Turing's tritone, Dartmouth's 6/8 jig), cross-weighting dynamically until all 8 converge on a blinding Eb-major tutti.",
+      "Anti-Verklärung Ending (Act III): Build a deliberate Wagnerian dominant pedal on F#7 (V7 of B major) as the Alignment Council awaits salvation—then resolve deceptively, subito pianissimo, onto Leibniz's bare C2-G2 open fifth from bar 1."
+    ],
+    "sample_libretto_excerpts": [
+      "DARTMOUTH BUFFO CHORUS (Act II, Sc. 1, G major, 6/8, Presto): 'Zwei Monate Sommer, zehn Männer, ein Saal — / Wir rechnen den Geist aus ein für allemal! / Kein Rätsel zu tief, keine Seele zu fein — / Bis August wird die Maschine gescheiter sein!' (Two months of summer, ten men, one hall—we'll calculate mind once and for all! No riddle too deep, no soul too fine—by August the machine will be cleverer!)",
+      "ACT I TRIO (Ada, Turing, von Neumann, A major -> D minor): ADA: 'Sie webt, doch sie erfindet nicht!' / TURING: 'Und hält sie, wenn das Band zerbricht?' / VON NEUMANN: 'Sie läuft — ob Regel oder Zahl, / Im selben Speicher, ein für allemal!' (ADA: 'It weaves, yet does not originate!' / TURING: 'And does it halt when the tape breaks?' / VON NEUMANN: 'It runs—whether rule or number, in the same memory, once and for all!')"
+    ]
+  },
+  "objections_to_wagner": [
+    "1. Drop 'Die Rechnung der Götter' and 'Bühnenfestspiel': Calling mortal, squabbling mathematicians 'Gods' ruins the sharpest comic-tragic truth of the subject. This is dramma giocoso (Don Giovanni / Figaro), not Bayreuth liturgy.",
+    "2. No Tristan-chord smuggling into Act III: Using F-B-D#-G# {3,5,8,11} aimed at B-major Verklärung tells the ear to worship a statistical mirror before checking whether it has a soul. That is musical fraud—a Parsifal wash in silicon clothing. Build the F#7 expectation if you must, then undercut it with a deceptive return to bare C-G.",
+    "3. Fix the Von Neumann motif: D4-F4-Ab4-F4-D4 is just a stock 1785 melodrama diminished triad going up and down—it does not embody data-equals-instruction. Use real invertible counterpoint / crab canon so the notes themselves prove the architecture.",
+    "4. Do not dissolve Ada Lovelace into Turing: Giving Act I only male voices and melting Ada away wastes the opera's finest lyrical-coloratura contrast and erases the exact human voice who first named the boundary between execution and origination.",
+    "5. Replace 'frozen Nibelheim' AI Winters with chamber-scale irony: A 60-piece brass frost makes a grant cut sound like Ragnarök; a brisk 3/8 XOR patter-trial followed by a skeletal string-quartet Lamento cuts ten times deeper and gives the 8-voice Attention explosion real dynamic contrast."
+  ],
+  "open_questions_for_r2": [
+    "Will Richard surrender B-major Verklärung for an ironic deceptive/unclosed cadence (V7 of B -> bare C-G fifth, or D-minor Don Giovanni reckoning), and where does Nietzsche place the final philosophical knife?",
+    "How should the AI itself be voiced in Act III: a 3-voice non-vibrato octave unison (Soprano + Countertenor + Bass), purely the 8-part Attention Chorus, or a machine that never originates an aria and only completes human phrases?",
+    "For the playable score deliverable on the box (MuseScore/LilyPond/FluidSynth), shall we lock a 4-number prototype suite in Round 2 (Vorspiel 1/0 opening, Turing Clarinet Cavatina, Von Neumann Crab Canon, 8-Head Attention Fugato) alongside the full libretto?"
+  ]
+}

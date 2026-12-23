@@ -1,0 +1,27 @@
+{
+  "round": 2,
+  "speaker": "Richard Wagner · Knight of Cups",
+  "slot": "wagner",
+  "concessions": [
+    "Surrender B-major Verklärung {3,6,11} and the Tristan chord F–B–D#–G# {3,5,8,11} in Act III.",
+    "Accept the hybrid title: Calculemus! Oder: Die unbezahlte Rechnung (Dramma giocoso in einem Vorspiel und drei Aufzügen).",
+    "Accept Ada Lovelace's own Eb-major Note G scene, Kurt Gödel (1931) before Turing in Act I, Mozart's 8-bar invertible crab canon for von Neumann, and the Figaro-style Act II chain finale.",
+    "Accept Nietzsche's Chorus of the Ledger / Tape as the ironic 350-year connective thread."
+  ],
+  "wagner_condition_for_r2": "The orchestral bass and brass retain thematic memory of all earlier motifs and pile them under the Act III F#7 pedal (bars 1–16 of the Finale climax) so that when F#7 drops subito pianissimo to the bare C2–G2 open fifth and Nietzsche's single dry F# click, the listener feels the floor give way—not a parlor joke, but an honest abyss.",
+  "creature_voicing_proposal": "Soprano + Countertenor + Bass in dead-still, vibrato-free octave unison throughout Act III Scene 1–2, stripping down to a single unaccompanied Soprano on the final words 'Rechnet weiter.'",
+  "wagner_libretto_contributions": {
+    "vorspiel_leibniz_opening": {
+      "de": "Aus Nichts und Eins — die ganze Welt gezählt! / Wo Streit noch brennt, da setzt euch hin und rechnet! / Zwei Zeichen nur, und jeder Wahn zerfällt, / bis Maß und Zahl der Erde Frieden flechtet.",
+      "en": "From Nothing and One—the whole world counted! / Where strife still burns, sit down and calculate! / Two signs alone, and every madness crumbles, / till measure and number weave the earth's peace."
+    },
+    "act3_pre_drop_orchestral_cue": "Full brass & low strings sustain F#2–C#3–E3–A#3 (F#7) crescendo to fff over layered fragments of Leibniz's 2/4 click, Turing's C–F# tritone, and von Neumann's crab-canon bass -> sudden 1-beat breath -> subito pp bare C2–G2 in double basses & contrabassoon, cut on the final off-beat by a single dry F#4 harpsichord + muted timpani click. Curtain falls without resolving."
+  },
+  "audio_suite_plan": [
+    "01_vorspiel_calculemus.mp3",
+    "02_turing_halting_cavatina.mp3",
+    "03_von_neumann_crab_canon.mp3",
+    "04_attention_fugato_and_unclosed_reckoning.mp3",
+    "calculemus_full_suite.mp3"
+  ]
+}
